@@ -1,0 +1,12 @@
+# .github/metadata.yaml
+description: "Swift implementation of Regulation (EU) 2016/679 (GDPR): the lawful bases of processing and the roles of controller and processor."
+topics:
+  - standards
+  - eu
+  - gdpr
+  - privacy
+  - legislation
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards

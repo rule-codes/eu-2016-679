@@ -11,4 +11,4 @@ Use this package when code states a lawful basis for processing personal data, o
 - A citation is an article, an optional paragraph and an optional point, numbered or lettered. Article 4's definitions are points of the article itself, so Article 4(7) has no paragraph. `description` writes the short form, `Article 6(1)(a)`, which does not show whether a number in parentheses is a paragraph or a point; compare citations by value, not by text.
 - Only this package makes citations: a basis's or role's `citation`. So every citation names a provision the regulation has. Code that needs to cite other provisions asks for them here.
 - Swift file names cannot hold a `/`, so files spell `` `2016/679` `` as `2016-679`.
-- `EU` is declared here only until swift-eu, which owns it, is published. This package then depends on swift-eu and declares only `` EU.`2016/679` ``.
+- `EU` is declared here only until eu, which owns it, is published. This package then depends on eu and declares only `` EU.`2016/679` ``.

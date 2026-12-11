@@ -1,5 +1,6 @@
-import EU_2016_679
 import Testing
+
+@testable import EU_2016_679
 
 enum `EU.2016-679.Citation Tests` {}
 
@@ -27,5 +28,16 @@ extension `EU.2016-679.Citation Tests`.Test.Unit {
     func `citations of different provisions differ`() {
         let all = EU.`2016/679`.Basis.allCases.map(\.citation) + EU.`2016/679`.Role.allCases.map(\.citation)
         #expect(Set(all).count == all.count)
+    }
+}
+
+extension `EU.2016-679.Citation Tests`.Test.Unit {
+
+    @Test
+    func `a paragraph and a point with the same text are different citations`() {
+        let paragraph = EU.`2016/679`.Citation(article: 6, paragraph: 1)
+        let point = EU.`2016/679`.Citation(article: 6, point: .number(1))
+        #expect(paragraph.description == point.description)
+        #expect(paragraph != point)
     }
 }

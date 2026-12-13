@@ -35,6 +35,11 @@ extension `EU.2016-679.Basis Tests`.Test.Unit {
     }
 
     @Test(arguments: EU.`2016/679`.Basis.allCases)
+    func `a basis is described by its stable spelling`(basis: EU.`2016/679`.Basis) {
+        #expect(basis.description == basis.rawValue)
+    }
+
+    @Test(arguments: EU.`2016/679`.Basis.allCases)
     func `each basis round trips through its stable spelling`(basis: EU.`2016/679`.Basis) {
         #expect(EU.`2016/679`.Basis(rawValue: basis.rawValue) == basis)
     }

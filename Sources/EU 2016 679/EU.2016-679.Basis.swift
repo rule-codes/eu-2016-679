@@ -28,3 +28,7 @@ extension EU.`2016/679`.Basis {
         return EU.`2016/679`.Citation(article: 6, paragraph: 1, point: .letter(letter))
     }
 }
+
+extension EU.`2016/679`.Basis: CustomStringConvertible {
+    public var description: String { rawValue }
+}
